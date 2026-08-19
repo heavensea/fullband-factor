@@ -1,0 +1,7 @@
+data_cache*/
+results_v3/
+__pycache__/
+*.npz
+*.pt
+*.log
+.DS_Store
